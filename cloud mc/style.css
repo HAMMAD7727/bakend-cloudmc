@@ -1,0 +1,316 @@
+/* Custom scrollbar styles */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1f2937; /* gray-800 */
+}
+
+::-webkit-scrollbar-thumb {
+    background: #4b5563; /* gray-600 */
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #6b7280; /* gray-500 */
+}
+
+/* Mobile navigation adjustments */
+@media (max-width: 767px) {
+    nav.fixed {
+        width: 100%;
+        height: 100vh;
+        z-index: 50;
+        transform: translateX(-100%);
+        transition: transform 0.3s ease-in-out;
+        top: 0;
+        left: 0;
+    }
+
+    nav:not(.hidden) {
+        transform: translateX(0);
+    }
+
+    main {
+        margin-left: 0 !important;
+        padding-top: 5rem !important;
+        padding-left: 1rem !important;
+        padding-right: 1rem !important;
+    }
+
+    .ml-64 {
+        margin-left: 0 !important;
+    }
+
+    /* Mobile menu button */
+    .mobile-menu-btn {
+        position: fixed;
+        top: 1rem;
+        left: 1rem;
+        z-index: 60;
+        background: #374151;
+        color: white;
+        border: none;
+        padding: 0.75rem;
+        border-radius: 0.5rem;
+        cursor: pointer;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Overlay for mobile menu */
+    .mobile-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.5);
+        z-index: 40;
+        display: none;
+    }
+
+    .mobile-overlay.active {
+        display: block;
+    }
+
+    /* Adjust grid layouts for mobile */
+    .grid {
+        grid-template-columns: 1fr !important;
+    }
+
+    /* Adjust text sizes for mobile */
+    .text-4xl {
+        font-size: 2rem;
+    }
+
+    .text-3xl {
+        font-size: 1.5rem;
+    }
+
+    .text-2xl {
+        font-size: 1.25rem;
+    }
+}
+
+/* Hover effects for cards */
+.bg-gray-800 {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.bg-gray-800:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+/* Smooth transitions for interactive elements */
+button, a {
+    transition: all 0.2s ease-in-out;
+}
+
+/* Custom styles for the ticket number display */
+#ticketNumber {
+    font-family: 'Courier New', monospace;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+#ticketNumber:hover {
+    transform: scale(1.05);
+}
+
+/* Footer positioning */
+body {
+    padding-bottom: 60px; /* Height of the footer */
+    position: relative;
+    min-height: 100vh;
+}
+
+footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+
+/* Admin panel specific styles */
+.admin-input:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px #3b82f6; /* blue-500 */
+}
+
+/* Responsive font sizes */
+@media (max-width: 640px) {
+    h1 {
+        font-size: 1.875rem; /* text-3xl */
+    }
+
+    h2 {
+        font-size: 1.5rem; /* text-2xl */
+    }
+
+    .text-3xl {
+        font-size: 1.5rem;
+    }
+}
+
+/* Animation for copied text feedback */
+@keyframes copied {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+.copied {
+    animation: copied 0.3s ease-in-out;
+}
+
+/* Modal styles */
+#instructionModal {
+    transition: opacity 0.3s ease-in-out;
+}
+
+#instructionModal.hidden {
+    display: none !important;
+}
+
+#instructionModal:not(.hidden) {
+    display: flex !important;
+}
+
+/* Modal content animation */
+#instructionModal .bg-gray-800 {
+    transform: scale(0.9);
+    transition: transform 0.3s ease-in-out;
+}
+
+#instructionModal:not(.hidden) .bg-gray-800 {
+    transform: scale(1);
+}
+
+/* Buy now button styles */
+.buy-now-btn {
+    transition: all 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+.buy-now-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Modal responsive adjustments */
+@media (max-width: 640px) {
+    #instructionModal .bg-gray-800 {
+        margin: 1rem;
+        max-width: calc(100% - 2rem);
+    }
+}
+
+/* Image styling enhancements */
+.hero-image {
+    transition: transform 0.3s ease-in-out;
+}
+
+.hero-image:hover {
+    transform: scale(1.02);
+}
+
+/* Logo styling */
+.nav-logo {
+    transition: transform 0.2s ease-in-out;
+}
+
+.nav-logo:hover {
+    transform: scale(1.1);
+}
+
+/* Modal image styling */
+.modal-image {
+    transition: transform 0.2s ease-in-out;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.modal-image:hover {
+    transform: scale(1.05);
+}
+
+/* Hero section text shadow */
+.hero-text {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+/* Responsive image adjustments */
+@media (max-width: 768px) {
+    .hero-section img {
+        object-position: center;
+    }
+    
+    .nav-logo {
+        width: 2.5rem;
+        height: 2.5rem;
+    }
+}
+
+/* Admin Panel Login Styles */
+#loginScreen {
+    background: linear-gradient(135deg, #1f2937 0%, #111827 100%);
+}
+
+#loginScreen .bg-gray-800 {
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3), 0 10px 10px -5px rgba(0, 0, 0, 0.1);
+    border: 1px solid #374151;
+}
+
+#loginScreen input[type="password"] {
+    transition: all 0.3s ease;
+}
+
+#loginScreen input[type="password"]:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(59, 130, 246, 0.3);
+}
+
+#loginScreen button {
+    transition: all 0.3s ease;
+}
+
+#loginScreen button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(59, 130, 246, 0.3);
+}
+
+/* Admin Panel Header */
+#adminPanel header {
+    border-bottom: 2px solid #374151;
+    padding-bottom: 1rem;
+    margin-bottom: 2rem;
+}
+
+/* Error message animation */
+#errorMessage {
+    animation: shake 0.5s ease-in-out;
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    75% { transform: translateX(5px); }
+}
+
+/* Admin panel link styling */
+a[href="admin.html"] {
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+a[href="admin.html"]:hover {
+    color: #ef4444 !important;
+    transform: translateX(5px);
+}
+
+a[href="admin.html"]::before {
+    content: "🔒";
+    margin-right: 0.5rem;
+    opacity: 0.7;
+}

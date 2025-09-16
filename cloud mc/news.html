@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News - CloudMC Store</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-900 text-white min-h-screen flex">
+    <!-- Left Navigation Bar -->
+    <nav class="fixed h-full w-64 bg-gray-800 p-4 flex flex-col">
+        <div class="flex items-center mb-8">
+            <img src="assets/nice pic.png" alt="CloudMC Logo" class="w-12 h-12 rounded-lg mr-3 object-cover nav-logo">
+            <div class="text-2xl font-bold">CloudMC Store</div>
+        </div>
+        <div class="flex flex-col space-y-4 flex-grow">
+            <a href="index.html" class="text-gray-400 hover:text-blue-400">Home</a>
+            <a href="ranks.html" class="text-gray-400 hover:text-blue-400">Ranks</a>
+            <a href="coins.html" class="text-gray-400 hover:text-blue-400">Coins</a>
+            <a href="reward.html" class="text-gray-400 hover:text-blue-400">Rewards</a>
+            <a href="news.html" class="text-white hover:text-blue-400">News</a>
+            <a href="staff.html" class="text-gray-400 hover:text-blue-400">Staff</a>
+            <a href="index.html#featured" class="text-gray-400 hover:text-blue-400">Featured Packages</a>
+            <a href="index.html#discounts" class="text-gray-400 hover:text-blue-400">Discounts</a>
+            <a href="index.html#whatsnew" class="text-gray-400 hover:text-blue-400">What's New</a>
+            <a href="admin.html" class="text-gray-400 hover:text-red-400 text-sm">Admin Panel</a>
+        </div>
+        <!-- Google Auth Button -->
+        <button class="bg-white text-gray-900 p-2 rounded-lg flex items-center justify-center gap-2 hover:bg-gray-200">
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+                <path fill="currentColor" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+                <path fill="currentColor" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+                <path fill="currentColor" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/>
+                <path fill="currentColor" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/>
+            </svg>
+            Sign in with Google
+        </button>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="ml-64 flex-grow p-8">
+        <!-- Hero Section -->
+        <section class="mb-12 relative overflow-hidden rounded-lg">
+            <div class="relative h-64 bg-gradient-to-r from-indigo-900 to-purple-900 rounded-lg">
+                <img src="assets/nice pic.png" alt="CloudMC News" class="absolute inset-0 w-full h-full object-cover opacity-80 rounded-lg hero-image">
+                <div class="relative z-10 flex items-center justify-center h-full">
+                    <div class="text-center text-white">
+                        <h1 class="text-4xl font-bold mb-4 drop-shadow-lg">Latest News</h1>
+                        <p class="text-lg drop-shadow-md">Stay updated with CloudMC developments!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Development Status -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold mb-6">🚧 Development Status</h2>
+            <div class="bg-gray-800 rounded-lg p-6 border-2 border-orange-500">
+                <div class="flex items-center mb-4">
+                    <div class="w-4 h-4 bg-orange-500 rounded-full mr-3 animate-pulse"></div>
+                    <h3 class="text-2xl font-bold text-orange-400">Support Server Under Development</h3>
+                </div>
+                <p class="text-gray-300 mb-4">
+                    Support Server Under Development — we made this Discord server to rearrange tickets in our whole
+                    Discord support server for better support and easy communication for staff.
+                </p>
+                <p class="text-gray-400 italic">credits: jassi, badmosh (discord developer)</p>
+            </div>
+        </section>
+
+        <!-- Recent Updates -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold mb-6">📰 Recent Updates</h2>
+            <div class="space-y-6">
+                <!-- Update 1 -->
+                <div class="bg-gray-800 rounded-lg p-6 border-l-4 border-green-500">
+                    <div class="flex items-center justify-between mb-3">
+                        <h3 class="text-xl font-bold text-green-400">New Reward System Launched</h3>
+                        <span class="text-sm text-gray-400">September 15, 2025</span>
+                    </div>
+                    <p class="text-gray-300 mb-3">
+                        We've introduced a comprehensive reward system including playtime rewards, daily events, and special tournaments.
+                        Players can now earn exclusive ranks and coins through active participation.
+                    </p>
+                    <div class="flex gap-2">
+                        <span class="bg-green-500 text-white px-3 py-1 rounded text-sm">New Feature</span>
+                        <span class="bg-blue-500 text-white px-3 py-1 rounded text-sm">Rewards</span>
+                    </div>
+                </div>
+
+                <!-- Update 2 -->
+                <div class="bg-gray-800 rounded-lg p-6 border-l-4 border-blue-500">
+                    <div class="flex items-center justify-between mb-3">
+                        <h3 class="text-xl font-bold text-blue-400">Website Redesign Complete</h3>
+                        <span class="text-sm text-gray-400">September 10, 2025</span>
+                    </div>
+                    <p class="text-gray-300 mb-3">
+                        Our website has been completely redesigned with a modern interface, improved navigation, and enhanced user experience.
+                        New features include password-protected admin panel and streamlined purchase process.
+                    </p>
+                    <div class="flex gap-2">
+                        <span class="bg-blue-500 text-white px-3 py-1 rounded text-sm">Website</span>
+                        <span class="bg-purple-500 text-white px-3 py-1 rounded text-sm">UI/UX</span>
+                    </div>
+                </div>
+
+                <!-- Update 3 -->
+                <div class="bg-gray-800 rounded-lg p-6 border-l-4 border-purple-500">
+                    <div class="flex items-center justify-between mb-3">
+                        <h3 class="text-xl font-bold text-purple-400">Discord Server Integration</h3>
+                        <span class="text-sm text-gray-400">September 5, 2025</span>
+                    </div>
+                    <p class="text-gray-300 mb-3">
+                        We've integrated our Discord server with the website for seamless communication.
+                        Players can now easily join our Discord community and create support tickets directly from the website.
+                    </p>
+                    <div class="flex gap-2">
+                        <span class="bg-purple-500 text-white px-3 py-1 rounded text-sm">Discord</span>
+                        <span class="bg-indigo-500 text-white px-3 py-1 rounded text-sm">Integration</span>
+                    </div>
+                </div>
+
+                <!-- Update 4 -->
+                <div class="bg-gray-800 rounded-lg p-6 border-l-4 border-yellow-500">
+                    <div class="flex items-center justify-between mb-3">
+                        <h3 class="text-xl font-bold text-yellow-400">Website Redesign V.2</h3>
+                        <span class="text-sm text-gray-400">September 20, 2025</span>
+                    </div>
+                    <p class="text-gray-300 mb-3">
+                        Added Staff page, News page, Rewards page, and updated Admin Panel.
+                    </p>
+                    <div class="flex gap-2">
+                        <span class="bg-yellow-500 text-white px-3 py-1 rounded text-sm">Update</span>
+                        <span class="bg-blue-500 text-white px-3 py-1 rounded text-sm">Website</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Upcoming Features -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold mb-6">🔮 Upcoming Features</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-gray-800 rounded-lg p-6 border border-yellow-500">
+                    <div class="text-center mb-4">
+                        <div class="text-3xl mb-2">🏆</div>
+                        <h3 class="text-xl font-bold text-yellow-400">Season 1 Rewards</h3>
+                    </div>
+                    <p class="text-gray-300">The season 1 leaderboard top player will get exclusive rewards.</p>
+                </div>
+                <div class="bg-gray-800 rounded-lg p-6 border border-gray-600">
+                    <div class="text-center mb-2">
+                        <div class="text-3xl mb-2">✨</div>
+                        <h3 class="text-xl font-bold text-gray-300">Coming Soon</h3>
+                    </div>
+                    <p class="text-gray-400">More features are being prepared.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Community Highlights -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold mb-6">🌟 Community Highlights</h2>
+            <div class="bg-gray-800 rounded-lg p-6">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
+                    <div class="text-center md:col-span-2">
+                        <p class="text-gray-300 mb-2">Join our Discord for real-time updates, support, and community events.</p>
+                        <a href="https://discord.gg/UNaPb7SYyf" target="_blank" class="inline-block bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-2 rounded-lg">Join Discord</a>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl font-bold text-indigo-400 mb-2">Live stats</div>
+                        <p class="text-gray-400">Coming soon from Discord API</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="fixed bottom-0 w-full bg-gray-800 py-4 text-center">
+        <p class="text-gray-400">@CloudMC 2025</p>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+

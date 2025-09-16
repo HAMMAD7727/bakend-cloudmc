@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Admin Login</title>
+    <link rel="stylesheet" href="/public/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Admin Login</h1>
+      <% if (error) { %>
+        <div class="alert"><%= error %></div>
+      <% } %>
+      <form method="post" action="/admin/login">
+        <label>Password</label>
+        <input type="password" name="password" placeholder="Enter admin password" required />
+        <p class="hint">Hardcoded password is in routes/admin.js (HARDCODED_PASSWORD)</p>
+        <button type="submit">Login</button>
+      </form>
+      <p><a href="/">← Back to site</a></p>
+    </div>
+  </body>
+  </html>
+
+

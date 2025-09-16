@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ranks - CloudMC Store</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-900 text-white min-h-screen flex">
+    <!-- Left Navigation Bar -->
+    <nav class="fixed h-full w-64 bg-gray-800 p-4 flex flex-col">
+        <div class="flex items-center mb-8">
+            <img src="assets/nice pic.png" alt="CloudMC Logo" class="w-12 h-12 rounded-lg mr-3 object-cover nav-logo">
+            <div class="text-2xl font-bold">CloudMC Store</div>
+        </div>
+        <div class="flex flex-col space-y-4 flex-grow">
+            <a href="index.html" class="text-gray-400 hover:text-blue-400">Home</a>
+            <a href="ranks.html" class="text-white hover:text-blue-400">Ranks</a>
+            <a href="coins.html" class="text-gray-400 hover:text-blue-400">Coins</a>
+            <a href="reward.html" class="text-gray-400 hover:text-blue-400">Rewards</a>
+            <a href="news.html" class="text-gray-400 hover:text-blue-400">News</a>
+            <a href="staff.html" class="text-gray-400 hover:text-blue-400">Staff</a>
+            <a href="index.html#featured" class="text-gray-400 hover:text-blue-400">Featured Packages</a>
+            <a href="index.html#discounts" class="text-gray-400 hover:text-blue-400">Discounts</a>
+            <a href="index.html#whatsnew" class="text-gray-400 hover:text-blue-400">What's New</a>
+            <a href="admin.html" class="text-gray-400 hover:text-red-400 text-sm">Admin Panel</a>
+        </div>
+        <!-- Google Auth Button -->
+        <button class="bg-white text-gray-900 p-2 rounded-lg flex items-center justify-center gap-2 hover:bg-gray-200">
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+                <path fill="currentColor" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+                <path fill="currentColor" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+                <path fill="currentColor" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/>
+                <path fill="currentColor" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/>
+            </svg>
+            Sign in with Google
+        </button>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="ml-64 flex-grow p-8">
+        <!-- Hero Section -->
+        <section class="mb-12 relative overflow-hidden rounded-lg">
+            <div class="relative h-64 bg-gradient-to-r from-green-900 to-blue-900 rounded-lg">
+                <img src="assets/nice pic.png" alt="CloudMC Ranks" class="absolute inset-0 w-full h-full object-cover opacity-80 rounded-lg hero-image">
+                <div class="relative z-10 flex items-center justify-center h-full">
+                    <div class="text-center text-white">
+                        <h1 class="text-4xl font-bold mb-4 drop-shadow-lg">Server Ranks</h1>
+                        <p class="text-lg drop-shadow-md">Choose your rank and unlock exclusive perks!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Warrior Rank -->
+            <div class="bg-gray-800 rounded-lg p-6 flex flex-col">
+                <h2 class="text-2xl font-bold mb-4">Warrior</h2>
+                <div class="text-3xl font-bold mb-4 text-green-500">₹30</div>
+                <ul class="text-gray-400 mb-6 flex-grow">
+                    <li class="mb-2">✓ Basic server perks</li>
+                    <li class="mb-2">✓ Access to /kit warrior</li>
+                    <li class="mb-2">✓ Colored chat</li>
+                </ul>
+                <button class="bg-green-500 text-white px-4 py-2 rounded-lg text-center hover:bg-green-600 buy-now-btn" data-package="Warrior">Buy Now</button>
+            </div>
+
+            <!-- Champion Rank -->
+            <div class="bg-gray-800 rounded-lg p-6 flex flex-col">
+                <h2 class="text-2xl font-bold mb-4">Champion</h2>
+                <div class="text-3xl font-bold mb-4 text-blue-500">₹70</div>
+                <ul class="text-gray-400 mb-6 flex-grow">
+                    <li class="mb-2">✓ All Warrior perks</li>
+                    <li class="mb-2">✓ Access to /kit champion</li>
+                    <li class="mb-2">✓ Custom nick color</li>
+                    <li class="mb-2">✓ 2 home locations</li>
+                </ul>
+                <button class="bg-blue-500 text-white px-4 py-2 rounded-lg text-center hover:bg-blue-600 buy-now-btn" data-package="Champion">Buy Now</button>
+            </div>
+
+            <!-- Titan Rank -->
+            <div class="bg-gray-800 rounded-lg p-6 flex flex-col">
+                <h2 class="text-2xl font-bold mb-4">Titan</h2>
+                <div class="text-3xl font-bold mb-4 text-purple-500">₹180</div>
+                <ul class="text-gray-400 mb-6 flex-grow">
+                    <li class="mb-2">✓ All Champion perks</li>
+                    <li class="mb-2">✓ Access to /kit titan</li>
+                    <li class="mb-2">✓ Custom join messages</li>
+                    <li class="mb-2">✓ 5 home locations</li>
+                    <li class="mb-2">✓ Access to /fly</li>
+                </ul>
+                <button class="bg-purple-500 text-white px-4 py-2 rounded-lg text-center hover:bg-purple-600 buy-now-btn" data-package="Titan">Buy Now</button>
+            </div>
+
+            <!-- King Rank -->
+            <div class="bg-gray-800 rounded-lg p-6 flex flex-col">
+                <h2 class="text-2xl font-bold mb-4">King</h2>
+                <div class="flex items-center mb-4">
+                    <div class="text-3xl font-bold text-yellow-500">₹350</div>
+                    <div class="ml-2 text-yellow-500">+ 1,000 coins</div>
+                </div>
+                <ul class="text-gray-400 mb-6 flex-grow">
+                    <li class="mb-2">✓ All Titan perks</li>
+                    <li class="mb-2">✓ Access to /kit king</li>
+                    <li class="mb-2">✓ Custom particle effects</li>
+                    <li class="mb-2">✓ 10 home locations</li>
+                    <li class="mb-2">✓ Priority server access</li>
+                </ul>
+                <button class="bg-yellow-500 text-white px-4 py-2 rounded-lg text-center hover:bg-yellow-600 buy-now-btn" data-package="King">Buy Now</button>
+            </div>
+
+            <!-- Legend Rank -->
+            <div class="bg-gray-800 rounded-lg p-6 flex flex-col border-2 border-red-500">
+                <div class="bg-red-500 text-white px-3 py-1 rounded-full text-sm self-start mb-2">BEST VALUE</div>
+                <h2 class="text-2xl font-bold mb-4">Legend</h2>
+                <div class="flex items-center mb-4">
+                    <div class="text-3xl font-bold text-red-500">₹450</div>
+                    <div class="ml-2 text-red-500">+ 2,500 coins</div>
+                </div>
+                <ul class="text-gray-400 mb-6 flex-grow">
+                    <li class="mb-2">✓ All King perks</li>
+                    <li class="mb-2">✓ Access to /kit legend</li>
+                    <li class="mb-2">✓ Custom armor trails</li>
+                    <li class="mb-2">✓ Unlimited home locations</li>
+                    <li class="mb-2">✓ Access to beta features</li>
+                    <li class="mb-2">✓ Monthly bonus rewards</li>
+                </ul>
+                <button class="bg-red-500 text-white px-4 py-2 rounded-lg text-center hover:bg-red-600 buy-now-btn" data-package="Legend">Buy Now</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Instruction Modal -->
+    <div id="instructionModal" class="fixed inset-0 bg-black bg-opacity-50 hidden z-50 flex items-center justify-center p-4">
+        <div class="bg-gray-800 rounded-lg max-w-md w-full p-6 relative">
+            <button id="closeModal" class="absolute top-4 right-4 text-gray-400 hover:text-white text-2xl">&times;</button>
+            
+            <!-- Header with image -->
+            <div class="text-center mb-6">
+                <img src="assets/nice pic.png" alt="CloudMC Logo" class="w-16 h-16 rounded-lg mx-auto mb-4 object-cover modal-image">
+                <h2 class="text-2xl font-bold">Purchase Instructions</h2>
+            </div>
+            
+            <!-- Discord Server -->
+            <div class="text-center mb-6">
+                <p class="text-gray-400 mb-2">Join our Discord server:</p>
+                <a href="https://discord.gg/fsyyZ93t" target="_blank" class="bg-blue-600 text-white px-4 py-2 rounded-lg inline-block hover:bg-blue-700">
+                    Join Discord Server
+                </a>
+            </div>
+
+            <!-- Instructions -->
+            <div class="bg-gray-700 p-4 rounded-lg mb-6">
+                <h3 class="font-bold mb-2">Next Steps:</h3>
+                <ol class="text-gray-400 list-decimal list-inside space-y-2 text-sm">
+                    <li>Join our Discord server.</li>
+                    <li>Create a ticket in the server.</li>
+                    <li>Ping `jassi` (the owner) in the ticket.</li>
+                </ol>
+            </div>
+
+            <!-- Close Button -->
+            <button id="closeModalBtn" class="w-full bg-gray-600 text-white px-4 py-2 rounded-lg hover:bg-gray-700">
+                Close
+            </button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="fixed bottom-0 w-full bg-gray-800 py-4 text-center">
+        <p class="text-gray-400">@CloudMC 2025</p>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
